@@ -1,0 +1,112 @@
+/* Modern Font ve Arka Plan */
+body {
+    font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+    /* Hafif mavi gradient arka plan ile gökyüzü hissi verelim */
+    background: linear-gradient(135deg, #e0f7fa 0%, #f0f4f8 100%);
+    min-height: 100vh;
+    color: #495057;
+}
+
+/* Header (Başlık) Alanı */
+header {
+    background: linear-gradient(90deg, #0d6efd 0%, #0a58ca 100%) !important;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3) !important;
+}
+
+header h1 {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Kart Tasarımı - Glassmorphism Etkisi ve Modern Dokunuşlar */
+.weather-card {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Yaylanma efekti */
+    border: none;
+    border-radius: 20px; /* Daha yuvarlak köşeler */
+    background: #ffffff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05); /* Çok hafif gölge */
+    overflow: hidden;
+    position: relative;
+}
+
+/* Hover (Üzerine gelince) Efekti */
+.weather-card:hover {
+    transform: translateY(-10px); /* Yukarı doğru hafif kalkış */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Kart Başlığı (Şehir Adı) */
+.card-header-custom {
+    background-color: transparent;
+    font-weight: 800;
+    color: #343a40;
+    font-size: 1.3rem;
+    padding-top: 20px;
+    text-align: center;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* Görsel Alanı */
+.weather-img-container {
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at center, #f8f9fa 0%, #ffffff 70%);
+    margin-bottom: 0;
+}
+
+.weather-img-container img {
+    max-height: 110px;
+    width: auto;
+    filter: drop-shadow(0 5px 5px rgba(0,0,0,0.1)); /* Görsele derinlik katar */
+    transition: transform 0.5s ease;
+}
+
+/* Kartın üzerine gelince görsel hafif büyüsün */
+.weather-card:hover .weather-img-container img {
+    transform: scale(1.1);
+}
+
+/* Sıcaklık Değeri */
+.temperature {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #0d6efd;
+    text-shadow: 2px 2px 4px rgba(13, 110, 253, 0.1);
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+/* Hava Durumu Metni (Güneşli, Bulutlu vs.) */
+.weather-status-text {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #6c757d;
+    background-color: #f8f9fa;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+/* Rüzgar Bilgisi */
+.weather-detail {
+    font-size: 0.95rem;
+    color: #555;
+    background-color: #e9ecef;
+    padding: 8px 15px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: transparent;
+    margin-top: 50px;
+}
